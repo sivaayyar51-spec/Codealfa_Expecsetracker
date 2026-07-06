@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1><i class="fa-solid fa-wallet"></i> Expense Tracker</h1>
+
+    <div class="summary">
+
+        <div class="card">
+            <h3>Balance</h3>
+            <h2>₹12,500</h2>
+        </div>
+
+        <div class="card income">
+            <h3>Total Income</h3>
+            <h2>₹20,000</h2>
+        </div>
+
+        <div class="card expense">
+            <h3>Total Expense</h3>
+            <h2>₹7,500</h2>
+        </div>
+
+    </div>
+
+    <div class="form">
+
+        <input type="text" placeholder="Enter Description">
+
+        <input type="number" placeholder="Enter Amount">
+
+        <select>
+            <option>Income</option>
+            <option>Expense</option>
+        </select>
+
+        <button>Add Transaction</button>
+
+    </div>
+
+
+    <div class="history">
+
+        <h2>Transaction History</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Description</th>
+                    <th>Amount</th>
+                    <th>Type</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Salary</td>
+                    <td>₹20,000</td>
+                    <td class="income-text">Income</td>
+                </tr>
+
+                <tr>
+                    <td>Groceries</td>
+                    <td>₹2,500</td>
+                    <td class="expense-text">Expense</td>
+                </tr>
+
+                <tr>
+                    <td>Internet Bill</td>
+                    <td>₹1,000</td>
+                    <td class="expense-text">Expense</td>
+                </tr>
+
+                <tr>
+                    <td>Freelancing</td>
+                    <td>₹5,000</td>
+                    <td class="income-text">Income</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+</body>
+</html>
